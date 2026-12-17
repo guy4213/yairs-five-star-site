@@ -1,0 +1,10 @@
+<svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="growth-icon-title">
+  <title id="growth-icon-title">Grow your business</title>
+  <circle cx="70" cy="70" r="70" fill="#EFF3FA"/>
+  <rect x="30.25" y="30.75" width="64" height="59" rx="7" fill="#EAECF2" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <rect x="39.25" y="40.25" width="70.5" height="63" rx="7" fill="white"/>
+  <rect x="53" y="82" width="10" height="10" rx="2" fill="#6C38FF"/>
+  <rect x="69.5" y="76" width="10" height="16" rx="2" fill="#6C38FF"/>
+  <rect x="86" y="68.5" width="10" height="23.5" rx="2" fill="#6C38FF"/>
+  <path d="M50 92h49M53 73.5l14-10 11 3L96.5 51M88.5 51h8v8" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,112 @@
+/* Custom styles on top of the Webflow export. Loaded after the Webflow CSS. */
+
+/* Hero cards (left: verified performance, right: Meta/Google Ads).
+   The PNGs already include rounded corners, a border and a soft shadow inside
+   ~30px of transparent margin, so the template wrapper's own shadow, border and
+   clipping are switched off. Widths are a bit larger than the original cards
+   (39% / 274px and 38% / 272px) so the visible card keeps about the same size. */
+.image-wrapper.hero-custom-card {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+}
+
+.image-wrapper.home-hero-left.hero-custom-card {
+  width: 43%;
+  max-width: 300px;
+}
+
+.image-wrapper.home-hero-bottom-right.hero-custom-card {
+  width: 41%;
+  max-width: 295px;
+}
+
+.hero-custom-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Hero main visual: one composite image (person + both cards baked in,
+   transparent background) filling the whole right column. The image file is
+   cropped to its content (the original had an empty transparent strip across
+   its top third, which pushed the hero far below the header). */
+.image-wrapper.hero-composite {
+  width: 100%;
+  max-width: 600px;
+  max-height: none;
+  overflow: visible;
+}
+
+.hero-composite img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The template makes the image column 106% of its grid column, left-aligned,
+   so the picture poked out past the right edge of the page container (the
+   white card touched the edge of the screen). Keep it inside the column,
+   aligned to the container's right edge. */
+.hero-v1-image-wrapper.hero-composite-wrap {
+  width: 100%;
+  max-width: none;
+  justify-content: flex-end;
+}
+
+/* Tablet / phone (single column): centered, inside the container padding. */
+@media screen and (max-width: 991px) {
+  .hero-v1-image-wrapper.hero-composite-wrap {
+    justify-content: center;
+  }
+}
+
+/* "See the results before you hire" (home): the left column is only ~340px wide, so the two
+   buttons don't fit side by side. Let the second one wrap to its own line instead of
+   squeezing each label onto two or three lines inside the button. */
+.buttons-row.results-intro-buttons {
+  flex-wrap: wrap;
+  row-gap: 16px;
+}
+
+.buttons-row.results-intro-buttons .w-button {
+  white-space: nowrap;
+}
+
+/* "Meet our matching process" (home): the three step cards are equal height and centered
+   vertically, so a shorter paragraph pushed that card's icon and heading a few px lower
+   than its neighbours. Align the content to the top so all three line up. */
+.card.process-card {
+  justify-content: flex-start;
+}
+
+/* Hero image: nudge it left, closer to the headline. On wide screens the image column is
+   wider than the 600px image, so there was a ~190px gap between the text and the picture.
+   The shift grows from 0 (at 1100px, where the image already fills its column) up to 50px
+   (from 1225px), so it can never run into the text on narrower screens. `right` is used
+   (not transform) because Webflow's scroll-in animation owns the element's transform. */
+.image-wrapper.hero-composite {
+  position: relative;
+  right: clamp(0px, calc((100vw - 1100px) * 0.4), 50px);
+}
+
+/* Home page: tighter gap between "See the results before you hire" and "Our marketers".
+   Both sections use the template's default .section padding (140px top + bottom = ~280px of
+   empty space between them); here each side is cut to 60px (smaller on narrower screens,
+   like the template's own responsive padding). */
+.section.results-section { padding-bottom: 60px; }
+.section.marketers-section { padding-top: 60px; }
+@media screen and (max-width: 991px) {
+  .section.results-section { padding-bottom: 50px; }
+  .section.marketers-section { padding-top: 50px; }
+}
+@media screen and (max-width: 767px) {
+  .section.results-section { padding-bottom: 40px; }
+  .section.marketers-section { padding-top: 40px; }
+}
+@media screen and (max-width: 479px) {
+  .section.results-section { padding-bottom: 36px; }
+  .section.marketers-section { padding-top: 36px; }
+}

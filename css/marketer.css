@@ -1,0 +1,37 @@
+/* Clove AI - marketer preview cards and profile pages.
+   New components only. Everything reuses the template's own colors, type scale, cards and badges;
+   nothing here changes an existing class. Loaded only by the pages that show marketer cards/profiles. */
+
+/* verified check next to a name (uses the template's .filled-icons: Filled Icons font, accent color) */
+.mk-verified { display: inline-block; margin-left: 6px; font-size: .85em; line-height: 1; vertical-align: -.06em; }
+h1 .mk-verified { font-size: .62em; vertical-align: .12em; }
+
+/* preview card: badges + compact verified performance, kept as ONE block so the card's own
+   space-between layout (top content / bottom content) stays exactly as it was */
+.mk-card-bottom { width: 100%; }
+.mk-perf { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--system--blue-100); }
+.mk-perf-label { margin-bottom: 12px; }
+.mk-nowrap { white-space: nowrap; }
+/* auto columns so every label (e.g. "Verified leads") stays on one line and all cards keep the same height */
+.mk-perf-grid { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; grid-column-gap: 6px; text-align: center; }
+/* reserve two label lines so every card has the same height, whatever the card width does to the wrapping */
+.mk-perf-grid .text-100 { min-height: 2.286em; }
+
+/* profile: Verified Performance */
+.mk-block { flex: 1; min-width: 0; }
+.mk-filters { display: flex; flex-wrap: wrap; grid-column-gap: 24px; grid-row-gap: 12px; margin-bottom: 24px; }
+.mk-filter-group { display: flex; flex-wrap: wrap; grid-column-gap: 8px; grid-row-gap: 8px; }
+.mk-filters .badge-secondary.category-badges { margin-left: 0; }
+.mk-metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); grid-column-gap: 16px; grid-row-gap: 16px; margin-bottom: 20px; }
+.mk-metric-card { padding: 20px 24px; border-color: var(--system--blue-100); }
+.mk-metric-card .text-100 { margin-bottom: 8px; }
+.mk-notes > p { margin-bottom: 6px; }
+
+/* profile: case studies and reviews */
+.mk-case-meta { display: flex; flex-wrap: wrap; grid-column-gap: 8px; grid-row-gap: 8px; margin-bottom: 12px; }
+.mk-case-metrics { display: flex; flex-wrap: wrap; grid-column-gap: 24px; grid-row-gap: 8px; margin: 16px 0 12px; }
+.mk-case-verified { margin-bottom: 20px; }
+.mk-rating { display: flex; flex-wrap: wrap; align-items: center; grid-column-gap: 10px; margin-bottom: 24px; }
+.mk-review-card { padding: 28px; border-color: var(--system--blue-100); }
+.mk-review-top { display: flex; align-items: center; justify-content: space-between; grid-column-gap: 12px; grid-row-gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.mk-stars { display: flex; grid-column-gap: 3px; }

@@ -1,0 +1,11 @@
+<svg width="140" height="141" viewBox="0 0 140 141" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hire-talent-title">
+  <title id="hire-talent-title">Hire the best talent</title>
+  <circle cx="70" cy="70.1797" r="70" fill="#EFF3FA"/>
+  <rect x="31.5" y="32" width="54" height="64" rx="7" fill="#EAECF2" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <rect x="41" y="40.5" width="58" height="67.5" rx="7" fill="white"/>
+  <path d="M51 55h36M51 63h30M51 71h22" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M51.5 88.5c3.75-1.6 9.8-6.35 12.1-10.3.95-1.65.2-2.85-1.6-1.5-3 2.25-5.4 8.05-4.3 11.1.55 1.55 2.05 1.2 3.55-.15l3.5-3.15c.85-.75 1.5-.45 1.35.55l-.25 1.9 5.15-1.2" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 94h25.5" stroke="#1C1F23" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="97.5" cy="89.75" r="15.25" fill="#005DFF"/>
+  <path d="m91.25 89.75 4.15 4.15 8.45-8.45" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
